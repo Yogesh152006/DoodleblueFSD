@@ -1,8 +1,8 @@
->>>>>>> origin/master
+
 
 const api = "http://localhost:5000/api"
 
-=======
+
 const API_BASE_URL =
 	import.meta.env.VITE_API_BASE_URL || "http://localhost:3000";
 
@@ -54,6 +54,6 @@ const api = {
 	put: (path, body) => request(path, { method: "PUT", body }),
 	delete: (path) => request(path, { method: "DELETE" }),
 };
->>>>>>> 2a55da3584adf25aac471c5a1651d0686355b9df
+
 
 export default api;
